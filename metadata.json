@@ -1,0 +1,7 @@
+{
+  "name": "TinyHost Clone",
+  "description": "A simple and elegant client-side HTML hosting service. Write your HTML, CSS, and JavaScript, and instantly get a shareable link to your live webpage. Perfect for quick prototypes, demos, and sharing snippets.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
